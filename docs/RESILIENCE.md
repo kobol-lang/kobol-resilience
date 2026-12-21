@@ -142,7 +142,7 @@ Publish both modules to the local Maven cache:
 - Adapter jar: 5 classes, major 61.
 - Core POM: no dependencies.
 - Adapter POM: imports `resilience4j-bom 2.4.0`; `kobol-resilience-core`
-  `0.1.6-SNAPSHOT` at compile scope; retry, circuit breaker, bulkhead, and
+  `0.1.6` at compile scope; retry, circuit breaker, bulkhead, and
   time limiter at runtime scope.
 
 ## Not done
